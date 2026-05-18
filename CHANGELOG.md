@@ -7,6 +7,7 @@ Nedenfor ses dato for release og beskrivelse af opgaver som er implementeret.
 ## [Under udvikling]
 
 * [PR-505](https://github.com/itk-dev/selvbetjening.aarhuskommune.dk/pull/505)
+  * Installerede [F2-integration](https://github.com/itk-dev/os2forms_f2)
   * Installerede [Locale Translation Context](https://www.drupal.org/project/locale_translation_context)
 * Opdaterede docker-compose template
 * [PR-561](https://github.com/itk-dev/selvbetjening.aarhuskommune.dk/pull/561)
