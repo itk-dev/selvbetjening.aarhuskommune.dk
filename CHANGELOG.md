@@ -6,9 +6,9 @@ Nedenfor ses dato for release og beskrivelse af opgaver som er implementeret.
 
 ## [Under udvikling]
 
-## [6.0.3] 2026-11-25
+## [6.0.3] 2026-11-30
 
-* Sikkedhedsopdatering af drupal core.
+* Sikkedhedsopdateringer.
 
 ## [6.0.2] 2026-11-20
 
