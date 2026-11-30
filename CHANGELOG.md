@@ -6,6 +6,9 @@ Nedenfor ses dato for release og beskrivelse af opgaver som er implementeret.
 
 ## [Under udvikling]
 
+* [PR-562](https://github.com/itk-dev/selvbetjening.aarhuskommune.dk/pull/562)
+  Konfigurering af `log_stdout`-modulet.
+
 ## [6.0.3] 2026-11-30
 
 * Sikkedhedsopdateringer.
