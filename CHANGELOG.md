@@ -6,6 +6,10 @@ Nedenfor ses dato for release og beskrivelse af opgaver som er implementeret.
 
 ## [Under udvikling]
 
+* [PR-561](https://github.com/itk-dev/selvbetjening.aarhuskommune.dk/pull/561)
+  Fjernede modulkoden til de afinstallederede modulder
+  `config_entity_revisions` og `webform_revisions`.
+
 ## [6.0.3] 2026-11-30
 
 * Sikkedhedsopdateringer.
