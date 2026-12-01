@@ -12,6 +12,12 @@ Nedenfor ses dato for release og beskrivelse af opgaver som er implementeret.
 * [PR-562](https://github.com/itk-dev/selvbetjening.aarhuskommune.dk/pull/562)
   Konfigurering af `log_stdout`-modulet.
 
+## [6.0.4] 2026-12-01
+
+* Opdaterede [OS2Forms Organisation](https://github.com/itk-dev/os2forms_organisation)
+    til `2.3.1`
+  * Tilføjede manglende titel på brugersøgningen i "Mine organisation data"-elementet.
+
 ## [6.0.3] 2026-11-30
 
 * Sikkedhedsopdateringer.
@@ -45,7 +51,7 @@ Nedenfor ses dato for release og beskrivelse af opgaver som er implementeret.
 
 ## [5.1.20] 2026-09-28
 
-* Opdaterede [OS2Forms Organisation](https://github.com/1itk-dev/os2forms_organisation)
+* Opdaterede [OS2Forms Organisation](https://github.com/itk-dev/os2forms_organisation)
   * Gjorde funktion/ansættelses vælger obligatorisk.
 * Opdaterede MaestroInheritTask så data nu overføres før adgangstjek.
 * Pakke-opdateringer heriblandt Drupal `10.6`.
@@ -954,7 +960,8 @@ og [OS2Forms 3.7.0](https://github.com/OS2Forms/os2forms/releases/tag/3.7.0)
 
 * GO borgersager
 
-[Under udvikling]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.3...HEAD
+[Under udvikling]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.4...HEAD
+[6.0.4]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.3...6.0.4
 [6.0.3]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.2...6.0.3
 [6.0.2]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.1...6.0.2
 [6.0.1]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.0...6.0.1
