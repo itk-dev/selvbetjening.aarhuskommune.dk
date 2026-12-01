@@ -6,11 +6,15 @@ Nedenfor ses dato for release og beskrivelse af opgaver som er implementeret.
 
 ## [Under udvikling]
 
-## [6.0.3] 2026-11-24
+## [6.0.4] 2026-12-01
 
 * Opdaterede [OS2Forms Organisation](https://github.com/itk-dev/os2forms_organisation)
     til `2.3.1`
   * Tilføjede manglende titel på brugersøgningen i "Mine organisation data"-elementet.
+
+## [6.0.3] 2026-11-30
+
+* Sikkedhedsopdateringer.
 
 ## [6.0.2] 2026-11-20
 
@@ -950,7 +954,11 @@ og [OS2Forms 3.7.0](https://github.com/OS2Forms/os2forms/releases/tag/3.7.0)
 
 * GO borgersager
 
-[Under udvikling]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.0...HEAD
+[Under udvikling]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.4...HEAD
+[6.0.4]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.3...6.0.4
+[6.0.3]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.2...6.0.3
+[6.0.2]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.1...6.0.2
+[6.0.1]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.0...6.0.1
 [6.0.0]: https://github.com/itk-dev/os2forms_selvbetjening/compare/5.1.22...6.0.0
 [5.1.22]: https://github.com/itk-dev/os2forms_selvbetjening/compare/5.1.21...5.1.22
 [5.1.21]: https://github.com/itk-dev/os2forms_selvbetjening/compare/5.1.20...5.1.21
