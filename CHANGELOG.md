@@ -6,6 +6,7 @@ Nedenfor ses dato for release og beskrivelse af opgaver som er implementeret.
 
 ## [Under udvikling]
 
+* Opdaterede docker-compose template
 * [PR-561](https://github.com/itk-dev/selvbetjening.aarhuskommune.dk/pull/561)
   Fjernede de afinstallerede moduler
   `config_entity_revisions` og `webform_revisions`.

@@ -4,5 +4,5 @@ config/
 # Ignore generated content
 web/modules/custom/selvbetjening_kp_forms/data/
 
-# Ignore config_entity_revisions
-web/modules/custom/config_entity_revisions/
+# Ignore files copied from 3rd parties, cf. "postinstall" in package.json
+web/themes/custom/os2forms_selvbetjening_theme/assets/js/dkfds.js
