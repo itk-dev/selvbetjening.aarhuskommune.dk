@@ -29,11 +29,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Create docker network
         run: |
           docker network create frontend
 
       - run: |
-          docker compose run --rm prettier 'web/themes/custom/**/js/**/*.js' --check
+          docker compose run --rm prettier --no-editorconfig 'web/themes/custom/**/js/**/*.js' --check
