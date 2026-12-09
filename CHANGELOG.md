@@ -6,6 +6,10 @@ Nedenfor ses dato for release og beskrivelse af opgaver som er implementeret.
 
 ## [Under udvikling]
 
+## [6.0.5] 2026-12-09
+
+* Sikkerhedsopdateringer
+
 ## [6.0.4] 2026-12-01
 
 * Opdaterede [OS2Forms Organisation](https://github.com/itk-dev/os2forms_organisation)
