@@ -958,7 +958,8 @@ og [OS2Forms 3.7.0](https://github.com/OS2Forms/os2forms/releases/tag/3.7.0)
 
 * GO borgersager
 
-[Under udvikling]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.4...HEAD
+[Under udvikling]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.5...HEAD
+[6.0.5]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.4...6.0.5
 [6.0.4]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.3...6.0.4
 [6.0.3]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.2...6.0.3
 [6.0.2]: https://github.com/itk-dev/os2forms_selvbetjening/compare/6.0.1...6.0.2
