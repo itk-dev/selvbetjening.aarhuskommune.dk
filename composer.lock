@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "da18ee6f11a3b3529e99a32732c7b037",
+    "content-hash": "13ae4d17d268dc683bd7e1b54c611bce",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -9526,16 +9526,16 @@
         },
         {
             "name": "os2forms/os2forms",
-            "version": "dev-drupal-11-selvbetjening.aarhuskommune.dk-and-issue-393",
+            "version": "dev-drupal-11-selvbetjening.aarhuskommune.dk-and-issue-393-and-digital-signature",
             "source": {
                 "type": "git",
                 "url": "https://github.com/itk-dev/os2forms.git",
-                "reference": "a15b7ba723acaf6a30167fd0ad1ed3ec9d667234"
+                "reference": "7e8a319a798ec76afe57494658b8fefe7eedfaa6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/itk-dev/os2forms/zipball/a15b7ba723acaf6a30167fd0ad1ed3ec9d667234",
-                "reference": "a15b7ba723acaf6a30167fd0ad1ed3ec9d667234",
+                "url": "https://api.github.com/repos/itk-dev/os2forms/zipball/7e8a319a798ec76afe57494658b8fefe7eedfaa6",
+                "reference": "7e8a319a798ec76afe57494658b8fefe7eedfaa6",
                 "shasum": ""
             },
             "require": {
@@ -9678,9 +9678,9 @@
             ],
             "description": "Drupal 10 OS2Form module provides advanced webform functionality for Danish Municipalities",
             "support": {
-                "source": "https://github.com/itk-dev/os2forms/tree/drupal-11-selvbetjening.aarhuskommune.dk-and-issue-393"
+                "source": "https://github.com/itk-dev/os2forms/tree/drupal-11-selvbetjening.aarhuskommune.dk-and-issue-393-and-digital-signature"
             },
-            "time": "2026-11-20T10:15:30+00:00"
+            "time": "2026-12-16T13:30:07+00:00"
         },
         {
             "name": "os2forms/os2forms_f2",
@@ -24742,9 +24742,9 @@
     "aliases": [
         {
             "package": "os2forms/os2forms",
-            "version": "dev-drupal-11-selvbetjening.aarhuskommune.dk-and-issue-393",
-            "alias": "6.2.2",
-            "alias_normalized": "6.2.2.0"
+            "version": "dev-drupal-11-selvbetjening.aarhuskommune.dk-and-issue-393-and-digital-signature",
+            "alias": "6.2.3",
+            "alias_normalized": "6.2.3.0"
         }
     ],
     "minimum-stability": "dev",
