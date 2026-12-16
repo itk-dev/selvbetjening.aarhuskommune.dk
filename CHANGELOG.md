@@ -6,6 +6,12 @@ Nedenfor ses dato for release og beskrivelse af opgaver som er implementeret.
 
 ## [Under udvikling]
 
+## [6.1.2] - 2026-12-16
+
+* Opdatering af OS2Forms CORE
+  * Sikre at den PDF der signeres gennem digital signatur får tilføjet
+    adressen i konvolutruden.
+
 ## [6.1.1] - 2026-12-09
 
 * Sikkerhedsopdateringer
